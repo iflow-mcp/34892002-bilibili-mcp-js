@@ -1,5 +1,5 @@
 {
-  "name": "bilibili-mcp-js",
+  "name": "@iflow-mcp/34892002-bilibili-mcp-js",
   "module": "index.ts",
   "type": "module",
   "private": false,
@@ -10,7 +10,7 @@
     "node": ">=20"
   },
   "bin": {
-    "bilibili-mcp": "./dist/index.js"
+    "iflow-mcp_34892002-bilibili-mcp-js": "./dist/index.js"
   },
   "files": [
     "dist/**/*",
